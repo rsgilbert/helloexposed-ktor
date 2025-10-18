@@ -5,7 +5,7 @@ import io.ktor.client.request.*
 import io.ktor.http.*
 import io.ktor.client.plugins.contentnegotiation.*
 import io.ktor.server.testing.*
-import net.passioncloud.model.FakeTaskRepository
+import net.passioncloud.FakeTaskRepository
 import net.passioncloud.model.Task
 import kotlin.test.Test
 import kotlin.test.assertContentEquals
