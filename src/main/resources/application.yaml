@@ -3,7 +3,7 @@ ktor:
         modules:
             - net.passioncloud.ApplicationKt.module
     deployment:
-        port: 8080
+        port: 8009
 postgres:
   url: "jdbc:postgresql://localhost/default"
   user: username
